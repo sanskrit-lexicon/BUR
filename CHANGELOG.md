@@ -1,4 +1,4 @@
-_Created: 30-05-2026 · Last updated: 05-09-2026_
+_Created: 30-05-2026 · Last updated: 30-11-2026_
 
 # Changelog
 
@@ -6,7 +6,9 @@ All notable changes to the BUR repository's metadata and documentation are recor
 The dictionary source text itself is maintained canonically in `csl-orig`.
 
 ## [Unreleased]
+<!-- entries land in changelog_queue/ -- appended via tools/changelog_queue_consume.py, consumed by cut_release.py at release-cut (H3355); direct bullets here are hook-blocked -->
 
+## [1.0.1] - 2026-11-30
 ### Added
 
 - Added a root `AGENTS.md` agent-entrypoint stub (H4634): names itself the agent entrypoint, links [CLAUDE.md](CLAUDE.md), points at the [Uprava org standard](https://github.com/gasyoun/Uprava/blob/main/AGENTS.md).
